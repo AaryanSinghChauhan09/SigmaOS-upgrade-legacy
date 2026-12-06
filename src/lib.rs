@@ -8,8 +8,11 @@
 //! - [`migration`]: Upgrade path logic and data migration helpers
 //! - [`compat`]: Compatibility checks for legacy SigmaOS versions
 
-pub mod migration;
 pub mod compat;
+pub mod config;
+pub mod error;
+pub mod migration;
+pub mod service;
 
 /// Initialise the legacy upgrade subsystem.
 ///
