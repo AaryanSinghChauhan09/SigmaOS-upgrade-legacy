@@ -1,7 +1,7 @@
 use anyhow::Result;
-use sigmaos_component::compat::{channel_for, Channel, Version};
-use sigmaos_component::config::Config;
-use sigmaos_component::migration::plan;
+use sigmaos_upgrade_legacy::compat::{channel_for, Channel, Version};
+use sigmaos_upgrade_legacy::config::Config;
+use sigmaos_upgrade_legacy::migration::plan;
 
 #[cfg(test)]
 mod tests {
