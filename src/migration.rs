@@ -192,7 +192,7 @@ mod tests {
         let p = plan(
             Version {
                 year: 26,
-                month: 0 + 11,
+                month: 11,
             },
             Version {
                 year: 26,
