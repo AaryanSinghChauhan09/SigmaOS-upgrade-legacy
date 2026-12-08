@@ -13,11 +13,3 @@ pub mod config;
 pub mod error;
 pub mod migration;
 pub mod service;
-
-/// Initialise the legacy upgrade subsystem.
-///
-/// Call this once at application startup to wire up both modules
-/// before invoking any migration or compatibility checks.
-pub fn init() {
-    // TODO: register migration paths and compat checks
-}
