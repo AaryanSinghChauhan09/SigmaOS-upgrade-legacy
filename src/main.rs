@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-upgrade-legacy — legacy upgrade planning CLI.
 //!
 //! Commands:

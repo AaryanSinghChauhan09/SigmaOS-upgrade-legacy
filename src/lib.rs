@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-upgrade-legacy
 //!
 //! Legacy system upgrade support tool for SigmaOS.
