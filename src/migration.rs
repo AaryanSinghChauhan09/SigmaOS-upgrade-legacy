@@ -141,7 +141,7 @@ impl MigrationStep {
 }
 
 /// Build the migration plan for `from -> to` under `home` (the user's
-/// SigmaOS state root, e.g. `$HOME/.local/share/sigmaos`).
+/// home directory — state lives in `home/.local/share/sigmaos`).
 ///
 /// `Direct` channel upgrades produce an empty plan. `CleanInstall`
 /// produces an error — callers should route those to the installer.

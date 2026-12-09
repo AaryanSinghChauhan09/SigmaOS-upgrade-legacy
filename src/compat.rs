@@ -32,6 +32,9 @@ impl Version {
         if year > 99 {
             year %= 100; // 2025 -> 25
         }
+        if year == 0 {
+            return Err(ComponentError::ConfigError(format!("bad year: {y}")));
+        }
         let month: u32 = m
             .parse()
             .map_err(|_| ComponentError::ConfigError(format!("bad month: {m}")))?;
@@ -133,6 +136,7 @@ mod tests {
         assert!(Version::parse("25").is_err());
         assert!(Version::parse("25.13").is_err());
         assert!(Version::parse("abc.def").is_err());
+        assert!(Version::parse("2100.01").is_err()); // year wraps to 0
     }
 
     #[test]
