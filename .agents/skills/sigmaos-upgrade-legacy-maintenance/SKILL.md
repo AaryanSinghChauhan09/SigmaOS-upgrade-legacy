@@ -1,6 +1,6 @@
 ---
 name: sigmaos-upgrade-legacy-maintenance
-description: Maintain SigmaOS-upgrade-legacy (system): Legacy upgrade path for older releases
+description: "Maintain SigmaOS-upgrade-legacy (system): Legacy upgrade path for older releases"
 ---
 
 # SigmaOS-upgrade-legacy Maintenance & Parity Skill
