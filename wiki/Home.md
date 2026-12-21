@@ -4,7 +4,7 @@ Legacy upgrade path for older releases
 
 ## Overview
 
-`SigmaOS-upgrade-legacy` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-upgrade-legacy` — Legacy upgrade path for older releases. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
