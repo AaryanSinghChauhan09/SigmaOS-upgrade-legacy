@@ -7,3 +7,6 @@ tier = 3
 [capabilities]
 contract_version = "1.0.0"
 principles = ["DRY", "KISS", "SOLID", "Arrange-Act-Assert", "Pristine-Sources"]
+
+[maturity]
+status = "implemented"
