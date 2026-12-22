@@ -8,5 +8,9 @@ tier = 3
 contract_version = "1.0.0"
 principles = ["DRY", "KISS", "SOLID", "Arrange-Act-Assert", "Pristine-Sources"]
 
+[contract]
+provides = []
+depends_on = ["SigmaOS-packages", "SigmaOS-system"]
+
 [maturity]
 status = "implemented"
