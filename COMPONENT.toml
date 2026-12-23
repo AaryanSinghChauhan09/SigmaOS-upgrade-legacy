@@ -1,6 +1,7 @@
 [component]
 name = "SigmaOS-upgrade-legacy"
 description = "Legacy upgrade path for older releases"
+license = "GPL-3.0-or-later"
 version = "0.1.0"
 tier = 3
 
