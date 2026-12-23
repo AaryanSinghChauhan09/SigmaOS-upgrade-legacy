@@ -1,7 +1,7 @@
 # SigmaOS-upgrade-legacy
 
 - **Description:** Legacy upgrade path for older releases
-- **Language:** Rust · **Maturity:** implemented
+- **Language:** Rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 7 source file(s), ~682 non-empty LOC
 - **Tests:** `tests/` present
 - **Depends on:** `SigmaOS-packages`, `SigmaOS-system`
