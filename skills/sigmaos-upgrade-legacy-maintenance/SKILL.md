@@ -21,7 +21,7 @@ Use this skill whenever modifying `SigmaOS-upgrade-legacy` code, tests, manifest
 | **License** | GPL-3.0-or-later |
 | **Tier** | Tier 3 |
 | **Provides** | None declared |
-| **Depends on** | None declared |
+| **Depends on** | "SigmaOS-packages", "SigmaOS-system" |
 
 ## 2. Current Status
 
