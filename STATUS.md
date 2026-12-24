@@ -70,6 +70,7 @@ Architectural and reliability patterns inspired by mature open-source components
 ## What's next
 
 - **Declared maturity:** `Implemented`
+- **Test evidence:** component-ci workflow runs fmt/clippy/build/test
 - Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
 - Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 
